@@ -1,1 +1,138 @@
 
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Bonjour Quindío, próximamente tu crepería francesa en Armenia, Colombia.">
+<title>Bonjour Quindío | Crêperie francesa</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#faf6ed;color:#173e32;font-family:Montserrat,Arial,sans-serif}
+header{background:#173e32;color:#e5c992;padding:22px 6%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:15px}
+.brand{font-family:"Playfair Display",serif;font-size:27px}
+nav{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+nav a{color:#fff;text-decoration:none;font-size:14px}
+.languages{display:flex;gap:6px}
+.languages button{background:transparent;border:1px solid #d5bb80;color:#fff;padding:6px 9px;border-radius:4px;cursor:pointer}
+.hero{min-height:82vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:65px 20px;background:radial-gradient(ellipse at center,#38654e,#102e25);color:#fff}
+.hero-inner{max-width:850px}
+.eyebrow{letter-spacing:4px;font-size:12px;color:#e5c992;text-transform:uppercase}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif}
+h1{font-size:clamp(54px,9vw,112px);font-weight:600;line-height:1.05;margin:26px 0;color:#f5e4bd}
+.hero p{font-size:clamp(18px,3vw,25px);line-height:1.6}
+.opening{display:inline-block;border:1px solid #e5c992;padding:14px 28px;color:#e5c992;border-radius:3px;margin-top:25px;letter-spacing:2px}
+section{padding:80px 7%;text-align:center}
+h2{font-size:clamp(32px,5vw,48px);margin:15px 0 25px}
+.intro p{max-width:780px;margin:auto;line-height:1.9}
+.menu{background:#efe8d9}
+.cards{max-width:1100px;margin:40px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:#fffaf0;border:1px solid #ddcfb3;padding:42px 25px;border-radius:8px}
+.card .symbol{font-size:48px}
+.card h3{font-size:28px;margin:20px 0 12px}
+.card p{font-size:15px;line-height:1.8}
+.location{background:#173e32;color:#fff}
+.location h2{color:#e5c992}
+.location p{line-height:1.8}
+footer{padding:28px 20px;text-align:center;background:#102e25;color:#dac9a7;font-size:12px;line-height:1.8}
+@media(max-width:700px){
+header{justify-content:center;text-align:center}
+nav{justify-content:center}
+.cards{grid-template-columns:1fr}
+section{padding:55px 20px}
+.hero{min-height:75vh}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="brand">Bonjour Quindío</div>
+<nav>
+<a href="#concept" data-es="Nosotros" data-fr="Notre concept" data-en="About us">Nosotros</a>
+<a href="#menu" data-es="La carta" data-fr="La carte" data-en="Menu">La carta</a>
+<a href="#contact" data-es="Contacto" data-fr="Contact" data-en="Contact">Contacto</a>
+<div class="languages">
+<button onclick="lang('es')">🇨🇴 ES</button>
+<button onclick="lang('fr')">🇫🇷 FR</button>
+<button onclick="lang('en')">🇬🇧 EN</button>
+</div>
+</nav>
+</header>
+
+<div class="hero">
+<div class="hero-inner">
+<div class="eyebrow" data-es="Crepería francesa · Colombia" data-fr="Crêperie française · Colombie" data-en="French crêperie · Colombia">Crepería francesa · Colombia</div>
+
+<h1>Bonjour<br>Quindío</h1>
+
+<p data-es="Un pedacito de Francia en el corazón del Quindío." data-fr="Un petit morceau de France au cœur du Quindío." data-en="A little piece of France in the heart of Quindío.">Un pedacito de Francia en el corazón del Quindío.</p>
+
+<div class="opening" data-es="PRÓXIMAMENTE EN ARMENIA" data-fr="BIENTÔT À ARMENIA" data-en="COMING SOON IN ARMENIA">PRÓXIMAMENTE EN ARMENIA</div>
+</div>
+</div>
+
+<section class="intro" id="concept">
+<div class="eyebrow" style="color:#98763f">FRANCE ♥ COLOMBIA</div>
+
+<h2 data-es="Dos culturas, una pasión" data-fr="Deux cultures, une passion" data-en="Two cultures, one passion">Dos culturas, una pasión</h2>
+
+<p data-es="Bonjour Quindío nace del encuentro entre la tradición francesa y la calidez colombiana. Un lugar para disfrutar de auténticas crepes, galettes inspiradas en Bretaña y el maravilloso café de nuestra región." data-fr="Bonjour Quindío est né de la rencontre entre la tradition française et la chaleur colombienne. Un lieu pour déguster d'authentiques crêpes, des galettes d'inspiration bretonne et le merveilleux café de notre région." data-en="Bonjour Quindío brings together French tradition and Colombian warmth. A place to enjoy authentic crêpes, Brittany-inspired galettes and wonderful local coffee.">Bonjour Quindío nace del encuentro entre la tradición francesa y la calidez colombiana. Un lugar para disfrutar de auténticas crepes, galettes inspiradas en Bretaña y el maravilloso café de nuestra región.</p>
+</section>
+
+<section class="menu" id="menu">
+
+<h2 data-es="Nuestros sabores" data-fr="Nos saveurs" data-en="Our flavours">Nuestros sabores</h2>
+
+<div class="cards">
+
+<div class="card">
+<div class="symbol">🥞</div>
+<h3 data-es="Crepes dulces" data-fr="Crêpes sucrées" data-en="Sweet crêpes">Crepes dulces</h3>
+<p data-es="Chocolate, frutas, caramelo y sabores deliciosos." data-fr="Chocolat, fruits, caramel et saveurs gourmandes." data-en="Chocolate, fruit, caramel and delicious flavours.">Chocolate, frutas, caramelo y sabores deliciosos.</p>
+</div>
+
+<div class="card">
+<div class="symbol">🍽️</div>
+<h3 data-es="Galettes saladas" data-fr="Galettes salées" data-en="Savoury galettes">Galettes saladas</h3>
+<p data-es="Inspiradas en la auténtica tradición bretona." data-fr="Inspirées de l'authentique tradition bretonne." data-en="Inspired by authentic Breton tradition.">Inspiradas en la auténtica tradición bretona.</p>
+</div>
+
+<div class="card">
+<div class="symbol">☕</div>
+<h3 data-es="Café del Quindío" data-fr="Café du Quindío" data-en="Quindío coffee">Café del Quindío</h3>
+<p data-es="El placer del café colombiano en cada taza." data-fr="Le plaisir du café colombien dans chaque tasse." data-en="The pleasure of Colombian coffee in every cup.">El placer del café colombiano en cada taza.</p>
+</div>
+
+</div>
+</section>
+
+<section class="location" id="contact">
+<div class="eyebrow">ARMENIA · QUINDÍO</div>
+<h2 data-es="¡Hasta pronto!" data-fr="À très bientôt !" data-en="See you soon!">¡Hasta pronto!</h2>
+<p data-es="Estamos preparando algo delicioso para ti." data-fr="Nous préparons quelque chose de délicieux pour vous." data-en="We are preparing something delicious for you.">Estamos preparando algo delicioso para ti.</p>
+<p>📍 Armenia, Quindío, Colombia</p>
+</section>
+
+<footer>
+BONJOUR QUINDÍO © 2026<br>
+🇫🇷 France & Colombia 🇨🇴
+</footer>
+
+<script>
+function lang(l){
+document.documentElement.lang=l;
+document.querySelectorAll('[data-'+l+']').forEach(el=>{
+el.textContent=el.getAttribute('data-'+l);
+});
+}
+</script>
+
+</body>
+</html>
+
