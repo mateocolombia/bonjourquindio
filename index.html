@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -6,9 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Bonjour Quindío, próximamente tu crepería francesa en Armenia, Colombia.">
 <title>Bonjour Quindío | Crêperie francesa</title>
-
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
-
 <style>
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -30,27 +27,29 @@ section{padding:80px 7%;text-align:center}
 h2{font-size:clamp(32px,5vw,48px);margin:15px 0 25px}
 .intro p{max-width:780px;margin:auto;line-height:1.9}
 .menu{background:#efe8d9}
-.cards{max-width:1100px;margin:40px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.card{background:#fffaf0;border:1px solid #ddcfb3;padding:42px 25px;border-radius:8px}
-.card .symbol{font-size:48px}
-.card h3{font-size:28px;margin:20px 0 12px}
-.card p{font-size:15px;line-height:1.8}
+.menu-columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;max-width:1150px;margin:36px auto 20px;align-items:start}
+.menu-panel{background:#fffaf0;border:1px solid #ddcfb3;border-radius:8px;padding:28px;text-align:left}
+.menu-panel h3{font-size:clamp(23px,3vw,30px);text-align:center;margin:0 0 18px;padding-bottom:18px;border-bottom:1px solid #c9ab70}
+.menu-list{margin:0;padding:0;list-style:none}
+.menu-line{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:13px 0;border-bottom:1px solid #e3dac7;font-size:15px;line-height:1.6}
+.menu-line:last-child{border-bottom:0}
+.menu-label{display:flex;align-items:baseline;gap:6px;min-width:0}
+.menu-name{overflow-wrap:anywhere}
+.menu-price{color:#795923;font-weight:600;flex-shrink:0;white-space:nowrap;font-variant-numeric:tabular-nums;font-size:.94em}
+.menu-special{font-weight:600}
+.menu-note{font-size:13px;line-height:1.7;color:#665a44;max-width:850px;margin:12px auto}
+.coffee{max-width:1150px;margin:32px auto 0;padding:28px;background:#fffaf0;border:1px solid #ddcfb3;border-radius:8px}
+.coffee h3{font-size:27px;margin:10px 0}
+.coffee p{line-height:1.7;margin-bottom:0}
 .location{background:#173e32;color:#fff}
 .location h2{color:#e5c992}
 .location p{line-height:1.8}
 footer{padding:28px 20px;text-align:center;background:#102e25;color:#dac9a7;font-size:12px;line-height:1.8}
-@media(max-width:700px){
-header{justify-content:center;text-align:center}
-nav{justify-content:center}
-.cards{grid-template-columns:1fr}
-section{padding:55px 20px}
-.hero{min-height:75vh}
-}
+@media(max-width:800px){.menu-columns{grid-template-columns:1fr}.menu-panel{padding:22px}}
+@media(max-width:700px){header{justify-content:center;text-align:center}nav{justify-content:center}section{padding:55px 20px}.hero{min-height:75vh}.menu-line{font-size:14px;gap:8px}.menu-panel{padding:18px}}
 </style>
 </head>
-
 <body>
-
 <header>
 <div class="brand">Bonjour Quindío</div>
 <nav>
@@ -64,66 +63,80 @@ section{padding:55px 20px}
 </div>
 </nav>
 </header>
-
 <div class="hero">
 <div class="hero-inner">
 <div class="eyebrow" data-es="Crepería francesa · Colombia" data-fr="Crêperie française · Colombie" data-en="French crêperie · Colombia">Crepería francesa · Colombia</div>
-
 <h1>Bonjour<br>Quindío</h1>
-
 <p data-es="Un pedacito de Francia en el corazón del Quindío." data-fr="Un petit morceau de France au cœur du Quindío." data-en="A little piece of France in the heart of Quindío.">Un pedacito de Francia en el corazón del Quindío.</p>
-
 <div class="opening" data-es="PRÓXIMAMENTE EN ARMENIA" data-fr="BIENTÔT À ARMENIA" data-en="COMING SOON IN ARMENIA">PRÓXIMAMENTE EN ARMENIA</div>
 </div>
 </div>
-
 <section class="intro" id="concept">
 <div class="eyebrow" style="color:#98763f">FRANCE ♥ COLOMBIA</div>
-
 <h2 data-es="Dos culturas, una pasión" data-fr="Deux cultures, une passion" data-en="Two cultures, one passion">Dos culturas, una pasión</h2>
-
 <p data-es="Bonjour Quindío nace del encuentro entre la tradición francesa y la calidez colombiana. Un lugar para disfrutar de auténticas crepes, galettes inspiradas en Bretaña y el maravilloso café de nuestra región." data-fr="Bonjour Quindío est né de la rencontre entre la tradition française et la chaleur colombienne. Un lieu pour déguster d'authentiques crêpes, des galettes d'inspiration bretonne et le merveilleux café de notre région." data-en="Bonjour Quindío brings together French tradition and Colombian warmth. A place to enjoy authentic crêpes, Brittany-inspired galettes and wonderful local coffee.">Bonjour Quindío nace del encuentro entre la tradición francesa y la calidez colombiana. Un lugar para disfrutar de auténticas crepes, galettes inspiradas en Bretaña y el maravilloso café de nuestra región.</p>
 </section>
-
 <section class="menu" id="menu">
-
-<h2 data-es="Nuestros sabores" data-fr="Nos saveurs" data-en="Our flavours">Nuestros sabores</h2>
-
-<div class="cards">
-
-<div class="card">
-<div class="symbol">🥞</div>
-<h3 data-es="Crepes dulces" data-fr="Crêpes sucrées" data-en="Sweet crêpes">Crepes dulces</h3>
-<p data-es="Chocolate, frutas, caramelo y sabores deliciosos." data-fr="Chocolat, fruits, caramel et saveurs gourmandes." data-en="Chocolate, fruit, caramel and delicious flavours.">Chocolate, frutas, caramelo y sabores deliciosos.</p>
+<div class="eyebrow" style="color:#98763f">BONJOUR QUINDÍO</div>
+<h2 data-es="Nuestra carta" data-fr="Notre carte" data-en="Our menu">Nuestra carta</h2>
+<p class="menu-note" data-es="Carta preliminar · Precios en pesos colombianos (COP)" data-fr="Carte prévisionnelle · Prix en pesos colombiens (COP)" data-en="Preliminary menu · Prices in Colombian pesos (COP)">Carta preliminar · Precios en pesos colombianos (COP)</p>
+<div class="menu-columns">
+<div class="menu-panel">
+<h3 data-es="Crepas dulces" data-fr="Crêpes sucrées" data-en="Sweet crêpes">Crepas dulces</h3>
+<ul class="menu-list">
+<li class="menu-line"><span class="menu-label"><span class="menu-name" data-es="Mantequilla o azúcar" data-fr="Beurre ou sucre" data-en="Butter or sugar">Mantequilla o azúcar</span></span><span class="menu-price">$ 8.000</span></li>
+<li class="menu-line"><span class="menu-label"><span class="menu-name" data-es="Mermelada o miel" data-fr="Confiture ou miel" data-en="Jam or honey">Mermelada o miel</span></span><span class="menu-price">$ 10.000</span></li>
+<li class="menu-line"><span class="menu-label"><span class="menu-name" data-es="Limón fresco" data-fr="Citron frais" data-en="Fresh lemon">Limón fresco</span></span><span class="menu-price">$ 10.000</span></li>
+<li class="menu-line"><span class="menu-label"><span class="menu-name" data-es="Chocolate oscuro o blanco" data-fr="Chocolat noir ou blanc" data-en="Dark or white chocolate">Chocolate oscuro o blanco</span></span><span class="menu-price">$ 12.000</span></li>
+<li class="menu-line"><span class="menu-label"><span class="menu-name" data-es="Crema de castañas" data-fr="Crème de marrons" data-en="Sweet chestnut spread">Crema de castañas</span></span><span class="menu-price">$ 12.000</span></li>
+<li class="menu-line"><span class="menu-label"><span class="menu-name" data-es="Caramelo casero de mantequilla salada" data-fr="Caramel au beurre salé maison" data-en="Homemade salted butter caramel">Caramelo casero de mantequilla salada</span></span><span class="menu-price">$ 13.000</span></li>
+<li class="menu-line"><span class="menu-label"><span class="menu-name" data-es="Manzana o banano" data-fr="Pomme ou banane" data-en="Apple or banana">Manzana o banano</span></span><span class="menu-price">$ 11.000</span></li>
+<li class="menu-line"><span class="menu-label"><span class="menu-name" data-es="Nutella" data-fr="Nutella" data-en="Nutella">Nutella</span></span><span class="menu-price">$ 14.000</span></li>
+<li class="menu-line"><span class="menu-label"><span class="menu-name" data-es="Banano con chocolate" data-fr="Banane-chocolat" data-en="Banana and chocolate">Banano con chocolate</span></span><span class="menu-price">$ 15.000</span></li>
+<li class="menu-line"><span class="menu-label"><span class="menu-name" data-es="Banano con Nutella" data-fr="Banane-Nutella" data-en="Banana and Nutella">Banano con Nutella</span></span><span class="menu-price">$ 16.000</span></li>
+<li class="menu-line"><span class="menu-label"><span class="menu-name" data-es="Chocolate con coco o almendras" data-fr="Chocolat-noix de coco ou amandes" data-en="Chocolate with coconut or almonds">Chocolate con coco o almendras</span></span><span class="menu-price">$ 15.000</span></li>
+<li class="menu-line"><span class="menu-label"><span class="menu-name" data-es="Manzana con caramelo de mantequilla salada" data-fr="Pomme-caramel au beurre salé" data-en="Apple and salted butter caramel">Manzana con caramelo de mantequilla salada</span></span><span class="menu-price">$ 16.000</span></li>
+<li class="menu-line menu-special"><span class="menu-label"><span class="local-mark" aria-hidden="true">🇨🇴</span><span class="menu-name" data-es="Arequipe" data-fr="Arequipe" data-en="Arequipe (milk caramel)">Arequipe</span></span><span class="menu-price">$ 12.000</span></li>
+<li class="menu-line menu-special"><span class="menu-label"><span class="local-mark" aria-hidden="true">🇨🇴</span><span class="menu-name" data-es="Arequipe con café del Quindío" data-fr="Arequipe-café du Quindío" data-en="Arequipe and Quindío coffee">Arequipe con café del Quindío</span></span><span class="menu-price">$ 15.000</span></li>
+</ul>
 </div>
-
-<div class="card">
-<div class="symbol">🍽️</div>
+<div class="menu-panel">
 <h3 data-es="Galettes saladas" data-fr="Galettes salées" data-en="Savoury galettes">Galettes saladas</h3>
-<p data-es="Inspiradas en la auténtica tradición bretona." data-fr="Inspirées de l'authentique tradition bretonne." data-en="Inspired by authentic Breton tradition.">Inspiradas en la auténtica tradición bretona.</p>
+<ul class="menu-list">
+<li class="menu-line"><span class="menu-label"><span class="menu-name" data-es="Jamón" data-fr="Jambon" data-en="Ham">Jamón</span></span><span class="menu-price">$ 15.000</span></li>
+<li class="menu-line"><span class="menu-label"><span class="menu-name" data-es="Queso" data-fr="Fromage" data-en="Cheese">Queso</span></span><span class="menu-price">$ 15.000</span></li>
+<li class="menu-line"><span class="menu-label"><span class="menu-name" data-es="Huevo" data-fr="Œuf" data-en="Egg">Huevo</span></span><span class="menu-price">$ 15.000</span></li>
+<li class="menu-line"><span class="menu-label"><span class="menu-name" data-es="Jamón y queso" data-fr="Jambon-fromage" data-en="Ham and cheese">Jamón y queso</span></span><span class="menu-price">$ 19.000</span></li>
+<li class="menu-line"><span class="menu-label"><span class="menu-name" data-es="Huevo y queso" data-fr="Œuf-fromage" data-en="Egg and cheese">Huevo y queso</span></span><span class="menu-price">$ 18.000</span></li>
+<li class="menu-line"><span class="menu-label"><span class="menu-name" data-es="Chorizo" data-fr="Chorizo" data-en="Chorizo">Chorizo</span></span><span class="menu-price">$ 20.000</span></li>
+<li class="menu-line"><span class="menu-label"><span class="menu-name" data-es="Camembert o queso de cabra" data-fr="Camembert ou chèvre" data-en="Camembert or goat cheese">Camembert o queso de cabra</span></span><span class="menu-price">$ 24.000</span></li>
+<li class="menu-line"><span class="menu-label"><span class="menu-name" data-es="Andouille francesa" data-fr="Andouille" data-en="French andouille sausage">Andouille francesa</span></span><span class="menu-price" data-es="Por definir" data-fr="À définir" data-en="To be confirmed">Por definir</span></li>
+<li class="menu-line"><span class="menu-label"><span class="menu-name" data-es="Salchicha bretona" data-fr="Saucisse bretonne" data-en="Breton sausage">Salchicha bretona</span></span><span class="menu-price">$ 22.000</span></li>
+<li class="menu-line"><span class="menu-label"><span class="menu-name" data-es="Salchicha grande" data-fr="Grande saucisse" data-en="Large sausage">Salchicha grande</span></span><span class="menu-price">$ 25.000</span></li>
+<li class="menu-line"><span class="menu-label"><span class="menu-name" data-es="Completa: jamón, huevo y queso" data-fr="Complète : jambon, œuf, fromage" data-en="Complète: ham, egg and cheese">Completa: jamón, huevo y queso</span></span><span class="menu-price">$ 24.000</span></li>
+<li class="menu-line menu-special"><span class="menu-label"><span class="local-mark" aria-hidden="true">🇨🇴</span><span class="menu-name" data-es="Pollo, queso y maíz" data-fr="Poulet, fromage et maïs" data-en="Chicken, cheese and corn">Pollo, queso y maíz</span></span><span class="menu-price">$ 24.000</span></li>
+<li class="menu-line menu-special"><span class="menu-label"><span class="local-mark" aria-hidden="true">🇨🇴</span><span class="menu-name" data-es="Carne de res desmechada y hogao" data-fr="Bœuf effiloché et hogao" data-en="Shredded beef and hogao">Carne de res desmechada y hogao</span></span><span class="menu-price">$ 27.000</span></li>
+<li class="menu-line"><span class="menu-label"><span class="menu-name" data-es="Extra de cebolla confitada" data-fr="Supplément confit d’oignons" data-en="Extra onion confit">Extra de cebolla confitada</span></span><span class="menu-price">+ $ 4.000</span></li>
+</ul>
 </div>
-
-<div class="card">
-<div class="symbol">☕</div>
+</div>
+<p class="menu-note" data-es="🇨🇴 Especialidades de inspiración colombiana. Precio de la andouille por definir según el abastecimiento." data-fr="🇨🇴 Spécialités d’inspiration colombienne. Prix de l’andouille à chiffrer selon l’approvisionnement." data-en="🇨🇴 Colombian-inspired specialties. Andouille price to be confirmed depending on availability.">🇨🇴 Especialidades de inspiración colombiana. Precio de la andouille por definir según el abastecimiento.</p>
+<div class="coffee">
+<div aria-hidden="true" style="font-size:32px">☕</div>
 <h3 data-es="Café del Quindío" data-fr="Café du Quindío" data-en="Quindío coffee">Café del Quindío</h3>
 <p data-es="El placer del café colombiano en cada taza." data-fr="Le plaisir du café colombien dans chaque tasse." data-en="The pleasure of Colombian coffee in every cup.">El placer del café colombiano en cada taza.</p>
 </div>
-
-</div>
 </section>
-
 <section class="location" id="contact">
 <div class="eyebrow">ARMENIA · QUINDÍO</div>
 <h2 data-es="¡Hasta pronto!" data-fr="À très bientôt !" data-en="See you soon!">¡Hasta pronto!</h2>
 <p data-es="Estamos preparando algo delicioso para ti." data-fr="Nous préparons quelque chose de délicieux pour vous." data-en="We are preparing something delicious for you.">Estamos preparando algo delicioso para ti.</p>
 <p>📍 Armenia, Quindío, Colombia</p>
 </section>
-
 <footer>
 BONJOUR QUINDÍO © 2026<br>
 🇫🇷 France & Colombia 🇨🇴
 </footer>
-
 <script>
 function lang(l){
 document.documentElement.lang=l;
@@ -132,7 +145,5 @@ el.textContent=el.getAttribute('data-'+l);
 });
 }
 </script>
-
 </body>
 </html>
-
